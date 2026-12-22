@@ -2,6 +2,23 @@
 
 A dashboard that correlates solar events with earthquake occurrences, and includes sky, atlas, and observing tools.
 
+**[Open the live tool](https://www.hardcode-studios.com/sol-earth-dashboard/)**
+
+![Sol-Earth Dashboard live SOHO solar image gallery](docs/screenshots/sol-earth-dashboard.jpg)
+
+The live dashboard displays recent SOHO extreme-ultraviolet solar observations in its image grid. The timestamps and imagery are a snapshot; live observations change over time.
+
+## Explore the standalone tools
+
+| Tool | Live demo | Source |
+| --- | --- | --- |
+| Radio Galaxy Explorer | [Open](https://www.hardcode-studios.com/sol-earth-dashboard/radio-galaxy-explorer.php) | [Repository and screenshot](https://github.com/HARDCODE-Studios/radio-galaxy-explorer) |
+| Sky Chart | [Open](https://www.hardcode-studios.com/sol-earth-dashboard/constellation-map.php) | [Repository and screenshot](https://github.com/HARDCODE-Studios/sky-chart) |
+| World Atlas | [Open](https://www.hardcode-studios.com/sol-earth-dashboard/world-map.php) | [Repository and screenshot](https://github.com/HARDCODE-Studios/world-atlas) |
+| AAVSO Observer | [Open](https://www.hardcode-studios.com/sol-earth-dashboard/aavso-observer.php) | [Repository](https://github.com/HARDCODE-Studios/aavso-observer) |
+
+The dashboard is intended for exploratory data comparison and education. Correlation alone does not establish a causal link between solar activity and earthquakes.
+
 ## Features
 
 - **Real-time Data Collection**: Automatically fetches earthquake data from USGS and solar/space weather data from multiple sources
