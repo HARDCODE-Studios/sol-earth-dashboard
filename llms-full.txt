@@ -1,0 +1,483 @@
+# Sol-Earth Dashboard - Complete Tool & Feature Reference
+
+Canonical Site: https://www.hardcode-studios.com/sol-earth-dashboard/
+Publisher: Hardcode Studios (https://www.hardcode-studios.com)
+Cost: Free, no account or installation required. Works on desktop and mobile browsers.
+
+---
+
+## Sol-Earth Dashboard (Platform)
+
+- Live Tool URL: https://www.hardcode-studios.com/sol-earth-dashboard/
+- Documentation URL: https://www.hardcode-studios.com/sol-earth-dashboard/about.php
+
+Sol-Earth Dashboard is a free browser toolkit for amateur astronomers, space weather watchers, and Earth science enthusiasts. No account, no install, and no paywall.
+
+### Highlights
+- Monitor live solar flares, CMEs, SOHO and SDO/HMI imagery, and NOAA SWPC alerts in one customizable dashboard.
+- Track global USGS earthquakes on tables and 2D/3D maps, including sun-facing alignment analysis.
+- Launch four full-screen interactive apps: Sky Chart, 2D/3D World Atlas, Radio Galaxy Explorer, and AAVSO Observer.
+- Show, hide, reorder, and resize dashboard cards in your browser with dark and light theme support.
+
+### Practical Examples
+- **Plan a clear night session**: Check Local Weather and NOAA Headline Alerts for aurora or clear skies, aim the Sky Chart to preview targets at 21:00, then log variable star estimates in AAVSO Observer.
+- **Track a major solar storm**: Open Recent Solar Events to inspect X-class or M-class flares, view live SOHO LASCO C2/C3 coronagraphs in SOHO & HMI Images, and read the Latest Situation Summary.
+- **Explore deep-sky research data in your browser**: Open Radio Galaxy Explorer to compare optical DSS2, 2MASS, WISE, PanSTARRS, and Roman WFI footprints side-by-side with NVSS, VLASS, and SUMSS radio surveys.
+
+### Platform Architecture & Navigation
+- **Main Dashboard (index.php)**: Modular grid displaying enabled cards with drag-to-reorder handles, collapsible headers, half/full width toggles, and a Card Visibility panel (Options button).
+- **All Tools Directory (cards-index.php)**: Categorized index of all 14 tools (News, Sol, Deep Sky, Earth) with live switches to enable or hide each card on the main dashboard.
+- **Focused Single-Card Views (card-view.php?card=...)**: Direct standalone URL for each of the 10 dashboard feeds so individual monitors can be bookmarked or shared.
+- **External Quick-Links Bar**: One-click links to 3D Solar System, Asteroid Tracker, Stellarium Web, NASA Eyes, Helioviewer, Cruiser SDO Viewer, USGS Earthquake Map, and COBS.
+- **Built-in Glossary Modal**: Searchable astronomy, solar physics, and seismology reference accessible from the top navbar and interactive highlighted terms.
+- **Data Status (status.php)**: Public page showing how recently each dashboard feed was stored, including USGS earthquakes, NOAA space weather, solar events, and sky imagery.
+
+### Authoritative Public Data Sources
+- **Solar & Space Weather**: NOAA Space Weather Prediction Center (SWPC), NASA DONKI, SOHO (LASCO C2/C3, EIT 171/195/284/304), Stanford JSOC SDO/HMI, and NOAA Synoptic Maps.
+- **Earth & Seismic**: USGS Earthquake Hazards Program API and Natural Earth public-domain geographic datasets.
+- **Astronomy & Deep Sky**: AAVSO (VSP, VSX, campaigns, alert notices), The Astronomer's Telegram, NASA SkyView, STScI DSS2, 2MASS, WISE, PanSTARRS, NVSS, VLASS, SUMSS, TGSS, VLA FIRST, NED, SIMBAD, ESA Gaia DR4, and NASA Roman WFI (MAST).
+
+### FAQ
+- **Q: Is Sol-Earth Dashboard free to use?**
+  A: Yes. All interactive apps and live space weather, solar, and earthquake tools are completely free to use in any modern desktop or mobile browser with no login required.
+- **Q: Where does Sol-Earth Dashboard get its data?**
+  A: Feeds come directly from public scientific providers including NOAA SWPC, NASA DONKI, SOHO, Stanford SDO/HMI, USGS, AAVSO, The Astronomer's Telegram, NASA SkyView, MAST Roman WFI, and ESA Gaia DR4.
+
+---
+
+## Sky Chart (Interactive Apps)
+
+- Live Tool URL: https://www.hardcode-studios.com/sol-earth-dashboard/constellation-map.php
+- Documentation URL: https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=constellation-map
+
+Point your phone at the night sky or pan on desktop to identify stars, planets, deep-sky objects, and all 88 IAU constellations from your exact location and time.
+
+### Highlights
+- Toggle 17 sky layers including live phone camera AR overlay, real optical/infrared sky surveys, constellation artwork, Milky Way, and coordinate grids.
+- Match your real backyard light pollution with the Bortle 1-9 limiting magnitude slider (magnitude 0.0 to 6.0+).
+- Aim naturally using your phone gyroscope with manual compass trim calibration, or animate the sky through the night or across all 12 months.
+- Practice recognizing all 88 constellations with the built-in Find and Identify mastery quiz.
+
+### Practical Examples
+- **Identify a bright star above your backyard**: Open Observer Location and tap Use My Live GPS Location, turn on Gyro aiming (or Camera layer for live AR overlay), and tap any star to see its name, azimuth, altitude, coordinates, and photo.
+- **Match suburban light pollution before going outside**: Open the Mag gauge and tap 4 (City Bortle 7-8) or 5 (Suburban Bortle 5-6) to hide faint stars you will not see naked-eye.
+- **Preview winter or summer constellations in advance**: Click the bottom Time pill, pick any month or date, set the time to 21:00, or press Year to animate the seasonal sky cycle.
+- **Learn all visible constellations**: Press Learn, choose Visible Sky (or All 88), and practice either Find mode (tap the named constellation in the sky) or Identify mode (multiple-choice recognition).
+
+### All 17 Sky Layers (Layers Popover)
+- **Photos (Sky Survey Overlay)**: Blends real all-sky photographic imagery behind the star chart with 5 selectable surveys: Optical (Mellinger), DSS2 Color, DSS2 Red, 2MASS (infrared), and WISE (mid-infrared), plus a 20%-100% Brightness slider.
+- **Camera (Live AR Sky Feed)**: Streams your device rear or front camera behind the sky overlays with a 20%-100% Camera Feed opacity slider and rear/front camera flip button.
+- **Const. Lines**: Draws stick-figure connecting lines for all 88 IAU constellations (on by default).
+- **Const. Art**: Displays mythological constellation artwork overlays with an adjustable 10%-85% Art Opacity slider.
+- **Const. Labels**: Shows constellation names, meanings, or 3-letter IAU codes (on by default).
+- **Star Points & Bg Stars**: Independent toggles for primary constellation stars and fainter background field stars.
+- **Star Labels**: Displays proper star names and key Bayer labels on bright stars.
+- **Planets**: Live ephemeris positions for the Sun, Moon, and Solar System planets.
+- **Deep Sky**: Plots Messier and notable deep-sky nebulae, galaxies, and star clusters.
+- **Milky Way**: Renders the galactic plane band across the sky dome.
+- **Alt-Az Grid & RA/Dec Grid**: Toggle local horizon altitude/azimuth coordinate lines and equatorial Right Ascension / Declination grid lines.
+- **Ecliptic**: Draws the apparent annual path of the Sun and planetary plane.
+- **Boundaries**: Displays official IAU constellation boundary polygons.
+- **Horizon & Day Sky**: Shows the local ground horizon mask with cardinal directions and optional realistic daytime sky lighting.
+- **None / Default Quick Actions**: Instantly clear all layers or restore the standard default layer set.
+
+### Sky Magnitude Filter & Bortle Scale Presets (Mag Popover)
+- **Continuous Limiting Magnitude Slider**: Adjust visible star threshold from magnitude 0.0 to 6.0 in 0.1-magnitude steps with live Bortle badge readout and one-click reset.
+- **Quick Magnitude Ticks**: Preset buttons for 0 (brightest beacons), 1, 2, 3 (Inner City, Bortle 9), 4 (City, Bortle 7-8), 5 (Suburban, Bortle 5-6), and 6+ (Dark Sky, Bortle 1-3, all stars).
+
+### Constellation Styling Controls (Style Popover)
+- **Line Colour, Width & Opacity**: 6 colour swatches (Sky Blue, Brand Yellow, Emerald, White, Violet, Rose) plus custom hex colour picker; Line Width 0.5px-4.0px; Line Opacity 15%-100%.
+- **Label Colour, Size & Format**: 6 colour swatches plus custom picker; Label Size 9px-18px; Label Format switch between Name (e.g. Orion), + Meaning (e.g. Orion / The Hunter), or 3-letter IAU Code (e.g. Ori).
+- **Star Size & Const. Stars Only**: Scale star dot sizes from 0.6x to 2.0x, and toggle Const. Stars Only to isolate constellation figure stars from field stars, plus Reset defaults.
+
+### Toolbar, Navigation, Gyro, Time & Search Controls
+- **Live Telemetry Readout & Compass Ribbon**: Continuous Azimuth (degrees + cardinal direction), Altitude, and Local Sidereal Time (LST) readout paired with a top compass tape.
+- **Gyroscope Sky Aim & Compass Trim**: Switches between Manual panning and live device orientation aiming, with a Compass Trim calibration bar (-90 to +90 degrees, -5/+5/0 quick steps).
+- **Zoom, FOV Badge & Aim Zenith**: Zoom in/out buttons, pinch/scroll zoom, live Field of View (FOV) degree readout, and one-tap Look Straight Up (Zenith) button.
+- **Night Vision, Hide UI & Fullscreen**: Red dark-adaptation Night Vision filter, Hide UI mode (double-tap sky to restore controls), and fullscreen stage mode.
+- **Date, Time & Animation Controls**: Bottom floating live clock pill opening Month stepper (Jan-Dec), Date/Year picker with year steppers, 24-hour local time slider (5-minute steps), 21:00 and Live shortcuts, plus Night and Year animation playback.
+- **Draggable Sky Search Palette**: Search by common name, Bayer code (e.g. eps Vol, Epsilon Eridani), Messier ID (M42), or constellation, filterable by All, Visible, Constellations, Stars, Planets, and Deep Sky.
+- **Observer Location Drawer**: Live GPS location lookup, city/town search, manual Latitude/Longitude entry, and 8 quick presets (Johannesburg, Cape Town, Durban, Sydney, London, New York, Tokyo, Equator).
+- **Quick Popup, Target Guide & Full Object Inspector**: Clicking any object opens a preview card with DSS/sky image, coordinates, camera Find guide, and Full Info drawer showing Azimuth, Altitude, RA, Dec, key stars, observational notes, Guide to Object crosshair banner, and Best Time Today culmination jump.
+- **Learn / Quiz Mastery Board**: Two interactive quiz modes (Find on sky and Identify multiple choice), switchable between Visible Sky or All 88 constellations, with Hints, object inspector link, mastered score counter, and board reset.
+
+### FAQ
+- **Q: Does the Sky Chart work on mobile phones with gyroscope aiming?**
+  A: Yes. Tap Manual/Gyro to enable live device orientation tracking, use Compass Trim (-90 to +90 degrees) if your phone magnetometer needs offset correction, and optionally turn on the Camera layer for an AR sky overlay.
+- **Q: Can I filter stars by my city light pollution level?**
+  A: Yes. Open the Mag button to set a limiting magnitude from 0.0 to 6.0 or tap quick Bortle presets for Inner City (Bortle 9), City (Bortle 7-8), Suburban (Bortle 5-6), or Dark Sky (Bortle 1-3).
+- **Q: Which sky photography surveys are available in Sky Chart?**
+  A: Enable the Photos layer to switch between Optical (Mellinger), DSS2 Color, DSS2 Red, 2MASS infrared, and WISE mid-infrared all-sky surveys with an adjustable brightness slider.
+
+---
+
+## World Atlas (Interactive Apps)
+
+- Live Tool URL: https://www.hardcode-studios.com/sol-earth-dashboard/world-map.php
+- Documentation URL: https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=world-map
+
+Spin a 3D globe or flatten into a 2D map to explore countries, flags, capitals, cities, languages, nationalities, oceans, rivers, lakes, mountains, and volcanoes.
+
+### Highlights
+- Switch seamlessly between an interactive 3D Earth globe and a 2D flat map with 10 toggleable geography layers.
+- Click any country, city, river, peak, or volcano for structured facts, flags, borders, and Wikimedia photos.
+- Use 1-click focus presets (All, Political, Water, Terrain) and colour schemes (Continents, Population, Minimal).
+- Test your knowledge with 7 quiz topics across Find and Identify modes, filtered by whole world or continent.
+
+### Practical Examples
+- **Drill country flags or capitals for a single continent**: Click Learn, pick Flags or Capitals & Cities, filter the region dropdown to Africa or Europe, and play Find (click on the globe) or Identify (multiple choice).
+- **Study physical geography without political clutter**: Click the Water preset to highlight oceans, seas, rivers, and lakes, or Terrain to isolate mountain ranges and volcanoes.
+- **Look up nationalities, languages, and bordering states**: Open Search, type a country, city, language, or nationality (e.g. Japanese, Swahili, Andes), and click a result to fly straight to it and open its fact drawer.
+
+### View Modes, Presets & Navigation
+- **3D Globe / 2D Flat Map Toggle**: Instant switching between orthographic 3D Earth globe and flat 2D world map while keeping selection and layers synced.
+- **1-Click Map Focus Presets**: All (balanced atlas), Political (countries, borders, capitals, cities), Water (oceans, seas, major rivers, lakes), and Terrain (mountains, ranges, volcanoes).
+- **Top HUD Readout & Right Zoom Strip**: Live hover indicator showing feature name, category badge, and latitude/longitude coordinates; plus Zoom In, Zoom Out, zoom factor badge, Reset View, and Fullscreen buttons.
+
+### All 10 Geography Layers (Layers Popover)
+- **Political & Settlement Layers**: Country Names, Continents, Cities, and Capitals Only toggle.
+- **Hydrology Layers**: Oceans & Seas, Rivers, and Lakes.
+- **Physical Terrain & Grid Layers**: Mountains, Volcanoes, and Lat / Lon Grid.
+
+### Style, Regions, Search, Inspector & Quiz Modes
+- **Country Fill Modes & Region Jump**: Colour countries by Continents, Population density/scale, or Minimal uniform style; 1-click camera jump chips for Africa, Europe, Asia, N. America, S. America, and Oceania.
+- **Explore Earth Search Drawer**: Searches countries, cities, nationalities, languages, rivers, lakes, mountains, and volcanoes with category filter tabs.
+- **Location Inspector & Photo Lightbox**: Displays country flag, key facts grid, summary blurb, Wikimedia photo with attribution and fullscreen lightbox, clickable Key Cities tags, Bordering Countries tags, and external reference links.
+- **Learn / Geography Quiz Board**: Find mode (locate target on globe/map) and Identify mode (multiple choice) across 7 topics: Countries, Flags, Nationalities, Capitals & Cities, Continents & Oceans, Rivers & Lakes, and Mountains & Volcanoes. Filterable by Whole World, Africa, Europe, Asia, North America, South America, or Oceania, with Hints, inspector shortcut, mastery counter, and reset.
+
+### FAQ
+- **Q: What geography quizzes are included in World Atlas?**
+  A: You can practice 7 topics (Countries, Flags, Nationalities, Capitals & Cities, Continents & Oceans, Rivers & Lakes, and Mountains & Volcanoes) in both Find-on-map and Identify multiple-choice modes, filtered by the whole world or any continent.
+- **Q: What map datasets power the World Atlas?**
+  A: Coastlines, borders, populated places, rivers, and lakes come from Natural Earth public-domain datasets, paired with live Wikimedia photos and summaries in the inspector.
+
+---
+
+## Radio Galaxy Explorer (Interactive Apps)
+
+- Live Tool URL: https://www.hardcode-studios.com/sol-earth-dashboard/radio-galaxy-explorer.php
+- Documentation URL: https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=radio-galaxy-explorer
+
+Compare optical/infrared sky images directly beside radio surveys at the exact same sky coordinates to locate host galaxies, inspect jets, and record evidence.
+
+### Highlights
+- Pan and zoom two locked split-screen panes: 9 optical/IR surveys (including Roman WFI) on the left and 5 radio surveys on the right.
+- Blend radio emission directly over optical imagery with a 0%-100% opacity slider and draggable vertical split divider.
+- Overlay Gaia DR4 stars, NED object names, Roman WFI detector footprints, and custom image gamma/clarity presets.
+- Browse curated radio galaxies including Fornax A and the MGCLS catalogue, mark candidate hosts, write notes, and export JSON.
+
+### Practical Examples
+- **Inspect Fornax A across optical and radio bands**: Open the Galaxies search dialog, filter coverage by Roman or pick Fornax A from Examples, switch the optical pane to Roman WFI or DSS2 Red, and raise the Blend slider to align the radio lobes.
+- **Log a candidate host galaxy and export evidence**: Center the purple crosshair on the optical host between two radio lobes, open Evidence, click + to add a mark, add notes, and click JSON or Copy link to share the exact coordinates and survey state.
+
+### Optical & Radio Sky Surveys
+- **9 Optical / Infrared Surveys (Left Pane)**: DSS2 Red, DSS2 Blue, DSS2 IR, 2MASS J, 2MASS H, 2MASS K, WISE 3.4 micron, PanSTARRS g, and NASA Nancy Grace Roman Space Telescope Wide Field Instrument (Roman WFI) mosaics with DSS2 Red underlay.
+- **5 Radio Surveys (Right Pane)**: NVSS (1.4 GHz), VLASS (3 GHz), SUMSS (843 MHz southern sky), TGSS (150 MHz), and VLA FIRST (1.4 GHz).
+- **Split Divider & Radio Blend**: Draggable vertical separator (18%-82% split with Reset button) plus a 0%-100% Blend slider to composite radio contours directly over the optical pane.
+
+### HUD Toolbar, Image Effects, Catalogue & Evidence Controls
+- **Movable & Collapsible HUD Dock**: Drag handle to reposition toolbar, collapse toggle, Fullscreen mode, Previous/Next source buttons, Width (FOV) slider from 0.08 to 120 arcminutes, and live RA/Dec coordinate readout.
+- **Overlay Toggles**: Purple crosshair cursor toggle, Names toggle (object labels, Gaia DR4 stars, and Roman WFI footprint outlines), and celestial Grid toggle.
+- **Per-Pane Image Effects & Presets**: Independent optical and radio SVG filter panels with gamma/clarity adjustments, Save Preset with custom name, Presets picker, and Reset.
+- **Galaxy Picker & Coverage Filters**: Searchable catalogue with 11 coverage filter chips: All, Roman, Gaia, NVSS, VLASS, SUMSS, FIRST, TGSS, 2MASS, WISE, and PanSTARRS, plus curated Examples list.
+- **Object Inspector & Evidence Drawer**: Click sky objects for Gaia/NED/Wikimedia facts and lightbox; open Evidence drawer to record candidate host marks at center, write up to 10,000-char notes, copy permalink, export JSON, inspect nearby objects and downloads, and jump to Legacy DR10 or SIMBAD.
+
+### FAQ
+- **Q: Which radio and optical surveys can I compare in Radio Galaxy Explorer?**
+  A: You can compare 9 optical/IR surveys (DSS2 Red/Blue/IR, 2MASS J/H/K, WISE 3.4, PanSTARRS g, and Roman WFI) alongside 5 radio surveys (NVSS, VLASS, SUMSS, TGSS, and VLA FIRST) at synchronized sky coordinates.
+- **Q: Does Radio Galaxy Explorer include Roman WFI and Gaia DR4 data?**
+  A: Yes. It displays Roman WFI footprints and imagery where coverage exists alongside Gaia DR4 star overlays, NED lookups, and curated MGCLS and Fornax A targets.
+
+---
+
+## AAVSO Observer (Interactive Apps)
+
+- Live Tool URL: https://www.hardcode-studios.com/sol-earth-dashboard/aavso-observer.php
+- Documentation URL: https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=aavso-observer
+
+A blind visual observing notebook for variable-star astronomers. Look up stars, load official AAVSO comparison sequences over interactive finder charts, and log unbiased estimates.
+
+### Highlights
+- Other observers' recent data stays hidden by default so your visual magnitude estimate remains scientifically unbiased.
+- Explore interactive DSS2 Red/Blue/IR and 2MASS J finder charts with live AAVSO VSP comparison stars and nearby variables.
+- Overlay or compare your own phone or telescope photo directly alongside the sky chart with a 0%-100% blend slider.
+- Log Practice or Real estimates with UTC timestamps, comparison star labels, chart IDs, equipment presets, and local export.
+
+### Practical Examples
+- **Make a blind visual estimate on SS Cyg or Mira**: Open Targets, type SS Cyg, inspect the AAVSO comparison stars on the DSS2 Red chart (or click Suggest comps), record your bracketed magnitude in Add observation, and only unlock Research history afterward.
+- **Verify a star field using a phone eyepiece photo**: Click Add comparison photo, pick your phone photo, and drag the Blend slider (0%-100%) to match your field stars against the DSS2 chart and comparison labels.
+
+### Interactive Sky Chart & Photo Comparison Controls
+- **Background Surveys & Field Width**: Switch between DSS2 Red (classic chart look), DSS2 Blue, DSS2 IR, and 2MASS J; adjust Field Width (FOV) smoothly from 5 to 120 arcminutes.
+- **Chart Overlays**: Independent toggles for Comps (AAVSO comparison stars), Variables (other named variable stars in field), Labels, RA/Dec Grid, Mark Point tool, and Image brightness/contrast/colour settings.
+- **Add Comparison Photo & Blend**: Load a local camera or phone photo to display side-by-side or overlay directly on the sky canvas with a 0%-100% Blend slider.
+
+### Targets Drawer, Star Info, Notebook & Review
+- **Targets Drawer & 70 mm Filter**: Search any star by name (VSX lookup), browse active AAVSO campaigns and beginner First Targets, and apply a 70 mm small-telescope reach filter with Hide Faint option.
+- **Star Tab (Blind Workflow)**: Shows VSX metadata, active campaign notes, live altitude arc gauge, Suggest Comps helper, clickable comparison list, official VSP chart image, historical wide/narrow DSS snapshots, and gated Research History light curve (hidden until you confirm).
+- **Add Observation Form**: Practice vs Real mode switch, local datetime + UTC offset with Use Clock Now button, Magnitude + Fainter Than checkbox, Observer Code, Brighter & Fainter comparison star labels, Chart ID & URL (autofilled from VSP), AAVSO comment codes, Notes (3,000 chars), Equipment presets (70AZ, binoculars, naked eye, refractor, reflector, 150 mm+, custom), Eyepiece, Sky Conditions, and Photo Note.
+- **Review, Guide & Tonight Checklist**: Local browser storage with exportable records (nothing auto-submitted to AAVSO), step-by-step visual Guide tab with exoplanet photometry links, and collapsible Tonight observing checklist.
+
+### FAQ
+- **Q: Does AAVSO Observer automatically submit my observations to AAVSO?**
+  A: No. All Practice and Real estimates stay locally in your browser until you export them, giving you full control before submitting through official AAVSO WebObs tools.
+- **Q: Why are other observers' magnitude estimates hidden by default?**
+  A: Following AAVSO visual observing best practices, hiding recent estimates prevents confirmation bias while you estimate a variable star's brightness yourself.
+
+---
+
+## Recent Solar Events (Sol & Space Weather)
+
+- Live Tool URL: https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=solar-events
+- Documentation URL: https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=solar-events
+
+Live table of recent solar flares and coronal mass ejections (CMEs), colour-coded by intensity class so strong eruptions stand out immediately.
+
+### Highlights
+- Combines NASA DONKI and NOAA SWPC solar flare and CME records in one chronological feed.
+- Colour-coded flare classes (A, B, C, M, X) with timestamps, active region numbers, and event details.
+- Built-in Intensity Guide modal explaining solar flare classification and radio blackout scales.
+
+### Practical Examples
+- **Check if an X-class flare just erupted**: Open Recent Solar Events and scan the top rows for red X-class or amber M-class badges, then click an event to inspect start, peak, and end UTC times.
+
+### Controls & Data Details
+- **Event Classification**: Displays GOES X-ray flare classes (C, M, X) and coronal mass ejections (CMEs) with colour-coded intensity badges.
+- **Header Actions**: Intensity Guide modal button, direct Data Status link, and dashboard card width toggle.
+- **Data Providers**: Scheduled ingestion from NOAA SWPC JSON feeds and NASA DONKI space weather endpoints.
+
+### FAQ
+- **Q: What solar events are tracked in Recent Solar Events?**
+  A: It logs recent solar flares across C, M, and X classes along with coronal mass ejections (CMEs) gathered from NOAA SWPC and NASA DONKI.
+
+---
+
+## SOHO & HMI Images (Sol & Space Weather)
+
+- Live Tool URL: https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=soho-hmi
+- Documentation URL: https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=soho-hmi
+
+Browse the latest solar spacecraft frames from SOHO and Stanford SDO/HMI, cached locally so you always see the newest published image without broken upstream feeds.
+
+### Highlights
+- Inspect SOHO LASCO C2 and C3 coronagraphs to spot Earth-directed halo CMEs.
+- Compare SOHO EIT extreme-ultraviolet channels (171, 195, 284, 304 Angstroms) and NOAA synoptic maps.
+- Examine active sunspot polarity with Stanford SDO/HMI magnetograms and white-light intensitygrams.
+- Switch between full Preview mode, multi-frame Grid mode, instant search, and zoomable lightbox.
+
+### Practical Examples
+- **Inspect sunspot groups before a flare**: Select HMI Intensitygram to see dark sunspot umbrae, then switch to HMI Magnetogram to inspect mixed magnetic polarities in active regions.
+
+### Instruments, Views & Controls
+- **SOHO Instruments**: LASCO C2 and C3 coronagraphs (outer solar corona and CMEs) plus EIT 171, 195, 284, and 304 Angstrom ultraviolet solar disk images.
+- **Stanford SDO/HMI & NOAA Synoptic**: HMI Magnetogram (solar magnetic field polarity), HMI Intensitygram (visible sunspots), and NOAA SWPC Synoptic Maps.
+- **Viewer Controls**: Searchable left sidebar, Preview vs Grid view toggle, frame count indicator, and interactive fullscreen image lightbox.
+
+### FAQ
+- **Q: Which solar wavelengths and spacecraft are shown in SOHO & HMI Images?**
+  A: It displays SOHO LASCO C2/C3 coronagraphs, SOHO EIT 171/195/284/304 EUV channels, Stanford SDO/HMI magnetograms and intensitygrams, and NOAA solar synoptic maps.
+
+---
+
+## The Sun Daily (Sol & Space Weather)
+
+- Live Tool URL: https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=sun-daily
+- Documentation URL: https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=sun-daily
+
+Pick any date to watch a daily solar synoptic video paired with that day's flares, CMEs, planetary Kp index, and solar wind readings.
+
+### Highlights
+- Split-screen layout: daily solar video player on the left and structured solar activity summary on the right.
+- Jump to any date (Year / Month / Day selector from 2020 onward) to review past solar storms.
+- Adjust video playback speed and click flare or CME entries to inspect details.
+
+### Practical Examples
+- **Review a historical geomagnetic storm date**: Enter a past storm date in the Year/Month/Day fields to play that day's solar disk movie beside its recorded flares, CME speeds, and peak Kp index.
+
+### Controls & Metrics
+- **Video Player & Speed Bar**: Full-height daily synoptic solar video with hover/tap playback speed buttons.
+- **Date Selector**: Separate Year, Month, and Day numeric inputs supporting dates from 2020 onward.
+- **Daily Solar Metrics Panel**: Displays clickable flare badges with UTC times, CME speeds and timestamps, Kp geomagnetic index badge, and solar wind values.
+
+### FAQ
+- **Q: Can I look up past dates in The Sun Daily?**
+  A: Yes. Enter any Year, Month, and Day from 2020 onward to load that day's synoptic solar video alongside its flare, CME, Kp index, and solar wind summary.
+
+---
+
+## Recent Earthquakes (Earth & Seismic)
+
+- Live Tool URL: https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=earthquakes
+- Documentation URL: https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=earthquakes
+
+Live global USGS earthquake table with inline magnitude and depth filters, colour-coded severity rows, and sun-facing alignment status for every quake.
+
+### Highlights
+- Filter instantly by minimum magnitude (0.1 to 9.9) and maximum depth in km (0 to 700 km).
+- See whether each earthquake occurred on the sun-facing side of Earth (daylight and subsolar point calculation).
+- Open the built-in Magnitude Scales guide or jump straight to the official USGS interactive map.
+
+### Practical Examples
+- **Isolate shallow strong earthquakes (M5.0+)**: Click the magnitude readout and set 5.0, then click the depth readout and enter 70 to show only shallow M5.0+ quakes worldwide.
+
+### Filters, Calculations & Controls
+- **Magnitude Filter**: Click-to-edit minimum magnitude threshold (0.1 to 9.9 in 0.1 steps; default 1.0).
+- **Depth Filter**: Click-to-edit maximum hypocentre depth in kilometres (0 to 700 km; default unlimited).
+- **Sun-Facing Analysis**: Computes whether each epicentre was in daylight (sun above horizon) and within 20 degrees of Earth's subsolar point at event time.
+- **Header Actions**: Magnitude Scales modal (Richter/Mw energy table and impact categories), USGS Map shortcut, Reload Data button, and card width toggle.
+
+### FAQ
+- **Q: What does sun-facing mean in the Recent Earthquakes tool?**
+  A: Each earthquake epicentre is checked at its UTC event time for daylight (sun above the local horizon) and proximity within 20 degrees of the subsolar point.
+
+---
+
+## Earthquake Map (Earth & Seismic)
+
+- Live Tool URL: https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=earthquake-map
+- Documentation URL: https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=earthquake-map
+
+Visualize recent global USGS earthquakes on an interactive 2D map or 3D globe with custom date ranges and colour-coded magnitude markers.
+
+### Highlights
+- Switch between a detailed 2D Leaflet world map and 3D globe view with one click.
+- Filter plotted earthquakes across any custom Start Date to End Date window.
+- Click markers to inspect magnitude, depth, location name, UTC timestamp, and USGS details.
+
+### Practical Examples
+- **Inspect a weekly seismic swarm along the Ring of Fire**: Set the Start and End date pickers to the last 7 days, click Refresh, and toggle 3D Globe view to inspect Pacific Rim plate boundaries.
+
+### Map Views & Controls
+- **Date Range Pickers**: Start Date and End Date inputs controlling which USGS earthquakes are plotted.
+- **2D / 3D Globe Toggle**: Switch between flat Leaflet map tiles and 3D Earth globe rendering.
+- **Refresh & Width Controls**: Manual map refresh button and full/half width layout toggle on the dashboard.
+
+### FAQ
+- **Q: Can I view earthquakes in 3D on the Earthquake Map?**
+  A: Yes. Click the globe icon in the Earthquake Map header to switch between the 2D Leaflet map and the 3D globe visualization.
+
+---
+
+## Local Weather (Earth & Seismic)
+
+- Live Tool URL: https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=weather-integration
+- Documentation URL: https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=weather-integration
+
+Quick local weather snapshot showing temperature, humidity, wind speed, visibility, and atmospheric pressure based on your device location.
+
+### Highlights
+- Automatic geolocation fetch with manual Location refresh.
+- Displays temperature, feels-like temperature, condition icon, humidity, wind speed, visibility, and barometric pressure.
+- Interactive glossary links on every weather metric for quick reference.
+
+### Practical Examples
+- **Check dew and wind risk before setting up a telescope**: Open Local Weather to check humidity (dew risk), wind speed (mount stability), and atmospheric visibility before heading outside.
+
+### Displayed Metrics & Controls
+- **Primary Conditions**: Location name, condition icon, current temperature, weather description, and feels-like temperature.
+- **Observing Grid**: Humidity percentage, wind speed, visibility distance, atmospheric pressure, and last-updated timestamp.
+- **Location Refresh & Retry**: Re-fetch coordinates from your device location or retry on transient network errors.
+
+### FAQ
+- **Q: Which weather metrics are shown in Local Weather?**
+  A: It shows current temperature, feels-like temperature, condition summary, humidity, wind speed, visibility, atmospheric pressure, and update time.
+
+---
+
+## Latest Situation Summary (News & Feeds)
+
+- Live Tool URL: https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=summary
+- Documentation URL: https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=summary
+
+A fast, plain-English briefing that pulls together current solar activity and recent notable global earthquakes so you know what is happening in ten seconds.
+
+### Highlights
+- Auto-generated bullet sentences summarizing recent solar flares, alerts, and seismic activity.
+- Shows exact last-updated timestamp and upstream sources (NOAA SWPC and USGS).
+- Ideal first check before drilling into full solar imagery or earthquake tables.
+
+### Practical Examples
+- **Morning 10-second space weather check**: Open the Latest Situation Summary to scan the top bullet points and see immediately whether solar or seismic activity is quiet or elevated.
+
+### How It Works
+- **Summary Builder**: Server-side summary engine combining stored NOAA SWPC solar events, advisories, and USGS earthquake highlights into concise bullet sentences.
+- **Source Attribution**: Displays live updated timestamp alongside NOAA SWPC and USGS source credits.
+
+### FAQ
+- **Q: What data is included in the Latest Situation Summary?**
+  A: It combines recent NOAA SWPC solar/space weather conditions with notable USGS global earthquake activity into a short bulleted overview.
+
+---
+
+## NOAA Headline Alerts (News & Feeds)
+
+- Live Tool URL: https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=noaa-headlines
+- Documentation URL: https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=noaa-headlines
+
+Featured space weather headlines, geomagnetic storm watches, and official announcements pulled directly from NOAA's Space Weather Prediction Center (SWPC).
+
+### Highlights
+- Displays official SWPC featured alerts with locally cached images and publication dates.
+- Links directly to full NOAA SWPC bulletins when you want technical forecast text.
+- Updated automatically on schedule so major G3-G5 geomagnetic watches are easy to spot.
+
+### Practical Examples
+- **Check for upcoming aurora or geomagnetic storm watches**: Open NOAA Headline Alerts to view the latest featured SWPC storm watches and operational updates in card format.
+
+### Feed Details
+- **Data Source**: Fetched on schedule from NOAA Space Weather Prediction Center (swpc.noaa.gov) featured headlines and stored locally with thumbnails.
+- **Display Layout**: Responsive multi-column card grid showing headline image, title, summary excerpt, publish date, and link to the original NOAA bulletin.
+
+### FAQ
+- **Q: Where do NOAA Headline Alerts come from?**
+  A: They are synced directly from the official NOAA Space Weather Prediction Center (SWPC) featured headlines feed.
+
+---
+
+## AAVSO Feed (News & Feeds)
+
+- Live Tool URL: https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=aavso
+- Documentation URL: https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=aavso
+
+Track active AAVSO variable-star observing campaigns and alert notices, or type any variable star name to inspect it and jump straight into the AAVSO Observer tool.
+
+### Highlights
+- Filter observing campaigns between Active campaigns and Recent history.
+- Read recent AAVSO Alert Notices highlighting urgent outbursts and professional-amateur collaborations.
+- Quick star lookup input (e.g. SS Cyg) with one-click launch into the full AAVSO Observer chart tool.
+
+### Practical Examples
+- **Find a variable star campaign to contribute to tonight**: Filter by Active campaigns, read the target summary, then click Observer tool to load its finder chart and comparison stars.
+
+### Controls & Workflow
+- **Campaign Filters**: Toggle between Active and Recent AAVSO campaigns alongside latest Alert Notices.
+- **Quick Star Lookup**: Enter any variable star designation (up to 40 chars, e.g. SS Cyg) to fetch details or launch AAVSO Observer directly.
+
+### FAQ
+- **Q: How is the AAVSO Feed different from AAVSO Observer?**
+  A: The AAVSO Feed card summarizes active campaigns, alert notices, and quick star lookups, while AAVSO Observer is the full-screen interactive finder chart and blind visual photometry notebook.
+
+---
+
+## Astronomer's Telegram (News & Feeds)
+
+- Live Tool URL: https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=astronomers-telegram
+- Documentation URL: https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=astronomers-telegram
+
+Follow rapid-response professional astronomy bulletins from The Astronomer's Telegram (ATel), covering newly discovered supernovae, novae, comets, fast radio bursts, and X-ray transients.
+
+### Highlights
+- Clean card grid of the latest ATel bulletins with titles, telegram numbers, subjects, and direct links.
+- Load More pagination button to browse further back through recent discoveries.
+- Ideal companion for amateur astronomers hunting bright new novae or comets.
+
+### Practical Examples
+- **Spot newly announced bright novae or comets**: Scan the latest Astronomer's Telegram cards for optical transient or comet outburst reports, then look up the target coordinates in Sky Chart or AAVSO Observer.
+
+### Feed & Controls
+- **Source**: Scheduled feed sourced from The Astronomer's Telegram (astronomerstelegram.org).
+- **Browsing Controls**: Responsive article grid with Load More Articles button to page through older telegrams.
+
+### FAQ
+- **Q: What kind of discoveries appear in The Astronomer's Telegram feed?**
+  A: ATel publishes rapid professional astronomy alerts on supernovae, galactic novae, cataclysmic variables, comets, gamma-ray bursts, fast radio bursts, and gravitational-wave counterparts.

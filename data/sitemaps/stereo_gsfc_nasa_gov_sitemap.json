@@ -1,0 +1,24 @@
+{
+    "source": "stereo.gsfc.nasa.gov",
+    "base_url": "https:\/\/stereo.gsfc.nasa.gov\/browse\/",
+    "instrument": null,
+    "paths": [
+        {
+            "path": "YYYY\/MM\/DD\/ahead\/euvi\/304\/256\/",
+            "pattern": "date_based",
+            "date_format": "YYYY\/MM\/DD",
+            "file_types": [
+                "jpg"
+            ],
+            "filename_patterns": [
+                "ahead_euvi_304_256_YYYYMMDD_HHMMSS.*"
+            ],
+            "sample_url": "https:\/\/stereo.gsfc.nasa.gov\/browse\/2025\/11\/15\/ahead\/euvi\/304\/256\/ahead_euvi_304_256_20251115_010530.jpg",
+            "sample_filenames": [
+                "ahead_euvi_304_256_20251115_010530.jpg",
+                "ahead_euvi_304_256_20251115_020530.jpg"
+            ]
+        }
+    ],
+    "generated_at": "2025-11-16 02:50:31"
+}

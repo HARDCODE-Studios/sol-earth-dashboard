@@ -1,0 +1,24 @@
+{
+  "name": "Sol-Earth Dashboard",
+  "short_name": "Sol-Earth",
+  "description": "Real-time space weather, solar flare and SOHO/HMI monitoring, USGS earthquake tracking, interactive Constellation Map, World Atlas, AAVSO Observer, and Radio Galaxy Explorer.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#102339",
+  "theme_color": "#102339",
+  "icons": [
+    {
+      "src": "assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+# Sol-Earth Dashboard
+
+> Free browser-based astronomy, space weather, solar imagery, and Earth geophysics platform by Hardcode Studios. Includes live NOAA SWPC alerts, SOHO/HMI solar frames, USGS earthquake tracking, and 4 full-screen interactive apps: Sky Chart, 2D/3D World Atlas, Radio Galaxy Explorer, and AAVSO Observer. No login or install required.
+
+- Base URL: https://www.hardcode-studios.com/sol-earth-dashboard/
+- Full Technical Catalog: [https://www.hardcode-studios.com/sol-earth-dashboard/llms-full.txt](https://www.hardcode-studios.com/sol-earth-dashboard/llms-full.txt)
+- XML Sitemap: [https://www.hardcode-studios.com/sol-earth-dashboard/sitemap.xml](https://www.hardcode-studios.com/sol-earth-dashboard/sitemap.xml)
+
+## Platform
+
+- [Sol-Earth Dashboard](https://www.hardcode-studios.com/sol-earth-dashboard/) ([Docs](https://www.hardcode-studios.com/sol-earth-dashboard/about.php)): Sol-Earth Dashboard is a free browser toolkit for amateur astronomers, space weather watchers, and Earth science enthusiasts. No account, no install, and no paywall.
+
+## Interactive Apps
+
+- [Sky Chart](https://www.hardcode-studios.com/sol-earth-dashboard/constellation-map.php) ([Docs](https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=constellation-map)): Point your phone at the night sky or pan on desktop to identify stars, planets, comets, deep-sky objects, and all 88 IAU constellations from your exact location and time.
+- [World Atlas](https://www.hardcode-studios.com/sol-earth-dashboard/world-map.php) ([Docs](https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=world-map)): Spin a 3D globe or flatten into a 2D map to explore countries, flags, capitals, cities, languages, nationalities, oceans, rivers, lakes, mountains, and volcanoes.
+- [Radio Galaxy Explorer](https://www.hardcode-studios.com/sol-earth-dashboard/radio-galaxy-explorer.php) ([Docs](https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=radio-galaxy-explorer)): Compare optical/infrared sky images directly beside radio surveys at the exact same sky coordinates to locate host galaxies, inspect jets, and record evidence.
+- [AAVSO Observer](https://www.hardcode-studios.com/sol-earth-dashboard/aavso-observer.php) ([Docs](https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=aavso-observer)): A blind visual observing notebook for variable-star astronomers. Look up stars, load official AAVSO comparison sequences over interactive finder charts, and log unbiased estimates.
+
+## Sol & Space Weather
+
+- [Recent Solar Events](https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=solar-events) ([Docs](https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=solar-events)): Live table of recent solar flares and coronal mass ejections (CMEs), colour-coded by intensity class so strong eruptions stand out immediately.
+- [SOHO & HMI Images](https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=soho-hmi) ([Docs](https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=soho-hmi)): Browse the latest solar spacecraft frames from SOHO and Stanford SDO/HMI, cached locally so you always see the newest published image without broken upstream feeds.
+- [The Sun Daily](https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=sun-daily) ([Docs](https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=sun-daily)): Pick any date to watch a daily solar synoptic video paired with that day's flares, CMEs, planetary Kp index, and solar wind readings.
+
+## Earth & Seismic
+
+- [Recent Earthquakes](https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=earthquakes) ([Docs](https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=earthquakes)): Live global USGS earthquake table with inline magnitude and depth filters, colour-coded severity rows, and sun-facing alignment status for every quake.
+- [Earthquake Map](https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=earthquake-map) ([Docs](https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=earthquake-map)): Visualize recent global USGS earthquakes on an interactive 2D map or 3D globe with custom date ranges and colour-coded magnitude markers.
+- [Local Weather](https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=weather-integration) ([Docs](https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=weather-integration)): Quick local weather snapshot showing temperature, humidity, wind speed, visibility, and atmospheric pressure based on your device location.
+
+## News & Feeds
+
+- [Latest Situation Summary](https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=summary) ([Docs](https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=summary)): A fast, plain-English briefing that pulls together current solar activity and recent notable global earthquakes so you know what is happening in ten seconds.
+- [NOAA Headline Alerts](https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=noaa-headlines) ([Docs](https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=noaa-headlines)): Featured space weather headlines, geomagnetic storm watches, and official announcements pulled directly from NOAA's Space Weather Prediction Center (SWPC).
+- [AAVSO Feed](https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=aavso) ([Docs](https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=aavso)): Track active AAVSO variable-star observing campaigns and alert notices, or type any variable star name to inspect it and jump straight into the AAVSO Observer tool.
+- [Astronomer's Telegram](https://www.hardcode-studios.com/sol-earth-dashboard/card-view.php?card=astronomers-telegram) ([Docs](https://www.hardcode-studios.com/sol-earth-dashboard/about.php?tool=astronomers-telegram)): Follow rapid-response professional astronomy bulletins from The Astronomer's Telegram (ATel), covering newly discovered supernovae, novae, comets, fast radio bursts, and X-ray transients.

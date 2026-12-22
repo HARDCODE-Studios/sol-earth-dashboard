@@ -1,0 +1,15 @@
+Solar System Photographic Cutouts - Sources & Licenses
+All source images are Public Domain (NASA / US Gov) or CC0 from Wikimedia Commons:
+- sun.png: NASA Solar Dynamics Observatory (SDO) AIA 304 Full Disk (Public Domain)
+- moon.png: NASA Lunar Reconnaissance Orbiter (LRO) Nearside Color Mosaic (Public Domain)
+- mercury.png: NASA MESSENGER True Color Mosaic (Public Domain)
+- venus.png: NASA Mariner 10 Real Color Mosaic (Public Domain)
+- mars.png: NASA Hubble Space Telescope Mars Full Disk (Public Domain)
+- jupiter.png: NASA Hubble OPAL 2024 Full Disk (Public Domain)
+- saturn.png: NASA Hubble Space Telescope Saturn Cutout (Public Domain)
+- uranus.png: NASA Voyager 2 Color Calibrated (CC0)
+- neptune.png: NASA Voyager 2 Full Disk (Public Domain)
+
+360-Degree Equirectangular Planetary Surface Maps (maps/*.jpg):
+- Derived from NASA/USGS data via Solar System Scope 2k textures on Wikimedia Commons (CC BY 4.0: https://creativecommons.org/licenses/by/4.0/)
+  (Moon LRO, Sun SDO, Mercury MESSENGER, Venus Magellan, Mars Viking/MGS, Jupiter Cassini/Hubble, Saturn Cassini, Uranus & Neptune Voyager 2)

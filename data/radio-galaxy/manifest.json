@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "retrievedAt": "2026-10-29",
+  "verifiedAt": "2026-10-29T11:46:48.553921+00:00",
+  "provenance": "NASA/HEASARC SkyView reprojections of NVSS and DSS2 Red. Observation dates unknown; retrieval is not observation.",
+  "sources": [
+    {
+      "id": "fornax-a",
+      "name": "Fornax A / NGC 1316",
+      "ra": 50.673825,
+      "dec": -37.208227,
+      "fov": 1.2,
+      "context": "Extended radio lobes around NGC 1316. Their brightness peaks are not the optical host position.",
+      "reference": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=NGC+1316",
+      "optical": {
+        "sha256": "196cec579da07e1c091e14094db81974ebcd6f00382df90a73bb35d9293c6405",
+        "bytes": 1062720,
+        "finiteFraction": 1.0,
+        "cuts": [
+          2991.0,
+          9884.0
+        ],
+        "fitsHeader": {
+          "CTYPE1": "RA---TAN",
+          "CTYPE2": "DEC--TAN",
+          "CRVAL1": 50.673825,
+          "CRVAL2": -37.208227,
+          "CDELT1": -0.00234375,
+          "CDELT2": 0.00234375,
+          "CRPIX1": 256.5,
+          "CRPIX2": 256.5,
+          "EQUINOX": 2000.0,
+          "SURVEY": "DSS2RED"
+        },
+        "file": "data/radio-galaxy/fornax-a-optical.fits",
+        "queryUrl": "https://skyview.gsfc.nasa.gov/current/cgi/runquery.pl?Position=50.673825%2C-37.208227&Survey=DSS2+Red&Coordinates=J2000&Projection=Tan&Pixels=512&Size=1.2&Return=FITS",
+        "survey": "DSS2 Red"
+      },
+      "radio": {
+        "sha256": "1df8d330d72e4a01067a2605c213a2381dee76aea6d2fa131f72b4d398452f94",
+        "bytes": 1062720,
+        "finiteFraction": 1.0,
+        "cuts": [
+          -0.007599999662488699,
+          0.023499999195337296
+        ],
+        "fitsHeader": {
+          "CTYPE1": "RA---TAN",
+          "CTYPE2": "DEC--TAN",
+          "CRVAL1": 50.673825,
+          "CRVAL2": -37.208227,
+          "CDELT1": -0.00234375,
+          "CDELT2": 0.00234375,
+          "CRPIX1": 256.5,
+          "CRPIX2": 256.5,
+          "EQUINOX": 2000.0,
+          "BUNIT": "JY/BEAM",
+          "SURVEY": "NVSS"
+        },
+        "file": "data/radio-galaxy/fornax-a-radio.fits",
+        "queryUrl": "https://skyview.gsfc.nasa.gov/current/cgi/runquery.pl?Position=50.673825%2C-37.208227&Survey=NVSS&Coordinates=J2000&Projection=Tan&Pixels=512&Size=1.2&Return=FITS",
+        "survey": "NVSS"
+      }
+    },
+    {
+      "id": "m87",
+      "name": "M87 / Virgo A",
+      "ra": 187.70593,
+      "dec": 12.39112,
+      "fov": 0.4,
+      "context": "Bright central radio galaxy. The 45-arcsecond NVSS beam cannot resolve the small optical jet.",
+      "reference": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=M+87",
+      "optical": {
+        "sha256": "5ff1b5c3bfa571ed3f5d5097a1e2f35e99a5419285c77365bd0c6130cf7ee822",
+        "bytes": 1062720,
+        "finiteFraction": 1.0,
+        "cuts": [
+          3113.0,
+          13336.0
+        ],
+        "fitsHeader": {
+          "CTYPE1": "RA---TAN",
+          "CTYPE2": "DEC--TAN",
+          "CRVAL1": 187.70593,
+          "CRVAL2": 12.39112,
+          "CDELT1": -0.00078125,
+          "CDELT2": 0.00078125,
+          "CRPIX1": 256.5,
+          "CRPIX2": 256.5,
+          "EQUINOX": 2000.0,
+          "SURVEY": "DSS2RED"
+        },
+        "file": "data/radio-galaxy/m87-optical.fits",
+        "queryUrl": "https://skyview.gsfc.nasa.gov/current/cgi/runquery.pl?Position=187.70593%2C12.39112&Survey=DSS2+Red&Coordinates=J2000&Projection=Tan&Pixels=512&Size=0.4&Return=FITS",
+        "survey": "DSS2 Red"
+      },
+      "radio": {
+        "sha256": "7625033ac62111d25e95985641d57d3302eaaf6bae2a6b96b64cd46def4b449e",
+        "bytes": 1062720,
+        "finiteFraction": 1.0,
+        "cuts": [
+          -0.06309999525547028,
+          5.213299751281738
+        ],
+        "fitsHeader": {
+          "CTYPE1": "RA---TAN",
+          "CTYPE2": "DEC--TAN",
+          "CRVAL1": 187.70593,
+          "CRVAL2": 12.39112,
+          "CDELT1": -0.00078125,
+          "CDELT2": 0.00078125,
+          "CRPIX1": 256.5,
+          "CRPIX2": 256.5,
+          "EQUINOX": 2000.0,
+          "BUNIT": "JY/BEAM",
+          "SURVEY": "NVSS"
+        },
+        "file": "data/radio-galaxy/m87-radio.fits",
+        "queryUrl": "https://skyview.gsfc.nasa.gov/current/cgi/runquery.pl?Position=187.70593%2C12.39112&Survey=NVSS&Coordinates=J2000&Projection=Tan&Pixels=512&Size=0.4&Return=FITS",
+        "survey": "NVSS"
+      }
+    },
+    {
+      "id": "3c31",
+      "name": "3C 31 / NGC 383",
+      "ra": 16.8542,
+      "dec": 32.4126,
+      "fov": 0.5,
+      "context": "Extended radio structure in a field with multiple optical galaxies. Proximity alone does not establish a host.",
+      "reference": "https://simbad.cds.unistra.fr/simbad/sim-id?Ident=3C+31",
+      "optical": {
+        "sha256": "511cdb7c98f9e56cc65ad21e65084e95b7618639f84861efebe92496589685cf",
+        "bytes": 1062720,
+        "finiteFraction": 1.0,
+        "cuts": [
+          3961.0,
+          9359.0
+        ],
+        "fitsHeader": {
+          "CTYPE1": "RA---TAN",
+          "CTYPE2": "DEC--TAN",
+          "CRVAL1": 16.8542,
+          "CRVAL2": 32.4126,
+          "CDELT1": -0.0009765625,
+          "CDELT2": 0.0009765625,
+          "CRPIX1": 256.5,
+          "CRPIX2": 256.5,
+          "EQUINOX": 2000.0,
+          "SURVEY": "DSS2RED"
+        },
+        "file": "data/radio-galaxy/3c31-optical.fits",
+        "queryUrl": "https://skyview.gsfc.nasa.gov/current/cgi/runquery.pl?Position=16.8542%2C32.4126&Survey=DSS2+Red&Coordinates=J2000&Projection=Tan&Pixels=512&Size=0.5&Return=FITS",
+        "survey": "DSS2 Red"
+      },
+      "radio": {
+        "sha256": "abbdc65f26c3e50a950e2c1adb69cb89625b8656512344074ce8356c5a5a9964",
+        "bytes": 1062720,
+        "finiteFraction": 1.0,
+        "cuts": [
+          -0.001500000013038516,
+          0.1972000002861023
+        ],
+        "fitsHeader": {
+          "CTYPE1": "RA---TAN",
+          "CTYPE2": "DEC--TAN",
+          "CRVAL1": 16.8542,
+          "CRVAL2": 32.4126,
+          "CDELT1": -0.0009765625,
+          "CDELT2": 0.0009765625,
+          "CRPIX1": 256.5,
+          "CRPIX2": 256.5,
+          "EQUINOX": 2000.0,
+          "BUNIT": "JY/BEAM",
+          "SURVEY": "NVSS"
+        },
+        "file": "data/radio-galaxy/3c31-radio.fits",
+        "queryUrl": "https://skyview.gsfc.nasa.gov/current/cgi/runquery.pl?Position=16.8542%2C32.4126&Survey=NVSS&Coordinates=J2000&Projection=Tan&Pixels=512&Size=0.5&Return=FITS",
+        "survey": "NVSS"
+      }
+    }
+  ]
+}

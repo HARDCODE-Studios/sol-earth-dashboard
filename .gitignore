@@ -1,0 +1,11 @@
+logs/
+*.log
+cache/
+assets/cache/
+data/radio-galaxy/cache/
+data/constellations/cache/
+data/world/cache/
+debug_*.txt
+graphify-out/
+.vscode/
+.env

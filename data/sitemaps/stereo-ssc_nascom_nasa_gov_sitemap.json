@@ -1,0 +1,25 @@
+{
+    "source": "stereo-ssc.nascom.nasa.gov",
+    "base_url": "https:\/\/stereo-ssc.nascom.nasa.gov",
+    "instrument": null,
+    "paths": [
+        {
+            "path": "\/beacon\/latest_256\/",
+            "pattern": "static",
+            "date_format": null,
+            "file_types": [
+                "jpg"
+            ],
+            "filename_patterns": [
+                "ahead_euvi_195_latest.*",
+                "behind_euvi_195_latest.*"
+            ],
+            "sample_url": "https:\/\/stereo-ssc.nascom.nasa.gov\/beacon\/latest_256\/ahead_euvi_195_latest.jpg",
+            "sample_filenames": [
+                "ahead_euvi_195_latest.jpg",
+                "behind_euvi_195_latest.jpg"
+            ]
+        }
+    ],
+    "generated_at": "2025-11-16 02:50:31"
+}

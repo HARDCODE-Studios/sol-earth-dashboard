@@ -1,0 +1,142 @@
+{
+    "source": "www.sidc.be",
+    "base_url": "https:\/\/www.sidc.be\/EUI\/data\/movie\/dailySynoptics\/",
+    "instrument": "EUI",
+    "paths": [
+        {
+            "path": "\/",
+            "pattern": "static",
+            "date_format": null,
+            "file_types": [
+                "mp4"
+            ],
+            "filename_patterns": [
+                "*_YYYYMMDD.*"
+            ],
+            "sample_url": "https:\/\/www.sidc.be\/EUI\/data\/movie\/dailySynoptics\/20241130_FSI174_L1.mp4",
+            "sample_filenames": [
+                "20241130_FSI174_L1.mp4",
+                "20241130_FSI304_L1.mp4",
+                "20241201_FSI174_L1.mp4",
+                "20241201_FSI304_L1.mp4",
+                "20241207_FSI304_L1.mp4"
+            ]
+        },
+        {
+            "path": "\/2020",
+            "pattern": "date_based",
+            "date_format": "YYYY",
+            "file_types": [
+                "mp4"
+            ],
+            "filename_patterns": [
+                "*_YYYYMMDD.*"
+            ],
+            "sample_url": "https:\/\/www.sidc.be\/EUI\/data\/movie\/dailySynoptics\/2020\/20201021_FSI174_L1.mp4",
+            "sample_filenames": [
+                "20201021_FSI174_L1.mp4",
+                "20201021_FSI304_L1.mp4",
+                "20201117_FSI174_L1.mp4",
+                "20201118_FSI174_L1.mp4",
+                "20201119_FSI174_L1.mp4"
+            ],
+            "date_range": {
+                "start": "20201021",
+                "end": "20201119"
+            }
+        },
+        {
+            "path": "\/2021",
+            "pattern": "date_based",
+            "date_format": "YYYY",
+            "file_types": [
+                "mp4"
+            ],
+            "filename_patterns": [
+                "*_YYYYMMDD.*"
+            ],
+            "sample_url": "https:\/\/www.sidc.be\/EUI\/data\/movie\/dailySynoptics\/2021\/20210114_FSI174_L1.mp4",
+            "sample_filenames": [
+                "20210114_FSI174_L1.mp4",
+                "20210115_FSI174_L1.mp4",
+                "20210116_FSI174_L1.mp4",
+                "20210117_FSI174_L1.mp4",
+                "20210201_FSI174_L1.mp4"
+            ],
+            "date_range": {
+                "start": "20210114",
+                "end": "20210216"
+            }
+        },
+        {
+            "path": "\/2022",
+            "pattern": "date_based",
+            "date_format": "YYYY",
+            "file_types": [
+                "mp4"
+            ],
+            "filename_patterns": [
+                "*_YYYYMMDD.*"
+            ],
+            "sample_url": "https:\/\/www.sidc.be\/EUI\/data\/movie\/dailySynoptics\/2022\/20220101_FSI174_L1.mp4",
+            "sample_filenames": [
+                "20220101_FSI174_L1.mp4",
+                "20220101_FSI304_L1.mp4",
+                "20220102_FSI174_L1.mp4",
+                "20220102_FSI304_L1.mp4",
+                "20220103_FSI174_L1.mp4"
+            ],
+            "date_range": {
+                "start": "20220101",
+                "end": "20220112"
+            }
+        },
+        {
+            "path": "\/2023",
+            "pattern": "date_based",
+            "date_format": "YYYY",
+            "file_types": [
+                "mp4"
+            ],
+            "filename_patterns": [
+                "*_YYYYMMDD.*"
+            ],
+            "sample_url": "https:\/\/www.sidc.be\/EUI\/data\/movie\/dailySynoptics\/2023\/20230102_FSI174_L1.mp4",
+            "sample_filenames": [
+                "20230102_FSI174_L1.mp4",
+                "20230102_FSI304_L1.mp4",
+                "20230104_FSI174_L1.mp4",
+                "20230104_FSI304_L1.mp4",
+                "20230105_FSI174_L1.mp4"
+            ],
+            "date_range": {
+                "start": "20230102",
+                "end": "20230112"
+            }
+        },
+        {
+            "path": "\/2024",
+            "pattern": "date_based",
+            "date_format": "YYYY",
+            "file_types": [
+                "mp4"
+            ],
+            "filename_patterns": [
+                "*_YYYYMMDD.*"
+            ],
+            "sample_url": "https:\/\/www.sidc.be\/EUI\/data\/movie\/dailySynoptics\/2024\/20240101_FSI174_L1.mp4",
+            "sample_filenames": [
+                "20240101_FSI174_L1.mp4",
+                "20240101_FSI304_L1.mp4",
+                "20240102_FSI174_L1.mp4",
+                "20240102_FSI304_L1.mp4",
+                "20240103_FSI174_L1.mp4"
+            ],
+            "date_range": {
+                "start": "20240101",
+                "end": "20240110"
+            }
+        }
+    ],
+    "generated_at": "2025-11-16 02:37:37"
+}

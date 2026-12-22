@@ -1,0 +1,25 @@
+{
+    "source": "solar.jhuapl.edu",
+    "base_url": "https:\/\/solar.jhuapl.edu",
+    "instrument": null,
+    "paths": [
+        {
+            "path": "\/secchi\/png\/soho\/lasco\/YYYY\/YYYYMMDD\/512\/",
+            "pattern": "date_based",
+            "date_format": "YYYY\/YYYYMMDD",
+            "file_types": [
+                "png"
+            ],
+            "filename_patterns": [
+                "lasco_c2_YYYYMMDD_HHMMSS.*",
+                "lasco_c3_YYYYMMDD_HHMMSS.*"
+            ],
+            "sample_url": "https:\/\/solar.jhuapl.edu\/secchi\/png\/soho\/lasco\/2025\/20251015\/512\/lasco_c2_20251015_010530.png",
+            "sample_filenames": [
+                "lasco_c2_20251015_010530.png",
+                "lasco_c3_20251015_010530.png"
+            ]
+        }
+    ],
+    "generated_at": "2025-11-16 02:50:31"
+}

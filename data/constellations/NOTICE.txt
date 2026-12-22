@@ -1,0 +1,21 @@
+Constellation & Star Catalog Attribution
+========================================
+
+Star positions, magnitudes, B-V indices, IAU constellation lines,
+IAU constellation boundaries, and Milky Way contours are derived from
+d3-celestial by Olaf Frohn (BSD-3-Clause License):
+  https://github.com/ofrohn/d3-celestial
+
+Underlying public astronomical catalogs:
+- ESA Hipparcos Main Catalogue (J2000.0)
+- IAU Constellation Names, Lines, and Delporte Boundaries
+
+Constellation Artwork Attribution
+=================================
+
+Constellation illustrations and star anchor mappings are derived from
+Stellarium's Modern (Western) skyculture:
+  https://github.com/Stellarium/stellarium/tree/master/skycultures/modern
+
+- Illustrations: Johan Meuris / Stellarium contributors (Free Art License)
+- Anchor metadata: Stellarium team (CC BY-SA 4.0)
